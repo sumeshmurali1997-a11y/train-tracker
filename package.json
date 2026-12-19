@@ -1,0 +1,6 @@
+{
+  "name": "train-tracker-pnr-proxy",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "railkit": "latest" }
+}
